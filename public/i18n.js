@@ -66,7 +66,7 @@ window.I18N = {
       'Ask for help with one thing this week.',
       'Celebrate one small win today — yours or your teen\'s.',
     ],
-    members_count: 'members', posts_count: 'forum topics', posts_count_one: 'forum topic', read_guide: 'Read guide →',
+    members_count: 'members', members_count_one: 'member', posts_count: 'forum topics', posts_count_one: 'forum topic', read_guide: 'Read guide →',
 
     learn_title: 'Guides', learn_lead: 'Clear, reliable guides written for mothers. Share them with family, teachers and anyone who loves your teen.',
     key_points: 'In a nutshell', min_read: 'min read', prev: '← Previous', next: 'Next →', print: 'Print',
@@ -184,7 +184,7 @@ window.I18N = {
       'Pide ayuda con una sola cosa esta semana.',
       'Celebra hoy un logro pequeño, tuyo o de tu adolescente.',
     ],
-    members_count: 'miembros', posts_count: 'temas en el foro', posts_count_one: 'tema en el foro', read_guide: 'Leer la guía →',
+    members_count: 'miembros', members_count_one: 'miembro', posts_count: 'temas en el foro', posts_count_one: 'tema en el foro', read_guide: 'Leer la guía →',
 
     learn_title: 'Guías', learn_lead: 'Guías claras y confiables escritas para mamás. Compártelas con la familia, los maestros y quien quiera a tu hijo o hija.',
     key_points: 'En pocas palabras', min_read: 'min de lectura', prev: '← Anterior', next: 'Siguiente →', print: 'Imprimir',

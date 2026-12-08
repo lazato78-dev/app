@@ -86,7 +86,7 @@
     document.body.append(el);
     setTimeout(() => el.remove(), 6000);
   }
-  const AV_COLORS = ['#2f5597', '#d96c4f', '#4f8a68', '#7666b8', '#c58a1c', '#3a7d8c', '#b0567a'];
+  const AV_COLORS = ['#2f5597', '#b4492e', '#2f6b4b', '#5b4aa3', '#86601a', '#2c6673', '#9a3f66'];
   function avatar(p, size) {
     const cls = 'avatar' + (size ? ' ' + size : '');
     if (p && p.avatar) return h('img', { class: cls, src: p.avatar, alt: '' });
@@ -156,7 +156,7 @@
         return h('a', { href, class: 'side-link' + (active ? ' active' : '') },
           h('span', { class: 'ic', 'aria-hidden': 'true' }, ic), label, badge || null);
       };
-      side.replaceChildren(
+      side.replaceChildren(...[
         link('#/home', '🏠', t('nav_home')),
         h('div', { class: 'side-sec' }, t('sec_learn')),
         link('#/learn', '📘', t('nav_learn')),
@@ -169,7 +169,7 @@
         link('#/messages', '✉️', t('nav_messages'), h('span', { class: 'badge', id: 'dmBadge' }, state.unread > 0 ? String(state.unread) : '')),
         h('div', { class: 'side-sec' }, t('sec_you')),
         link('#/account', '⚙️', t('nav_account')),
-        h('div', { class: 'side-crisis' }, t('footer_crisis')));
+        h('div', { class: 'side-crisis' }, t('footer_crisis'))].filter(Boolean));
     } else {
       side.replaceChildren();
     }
@@ -382,7 +382,7 @@
         h('h1', { style: 'margin-bottom:6px' }, `${t('hello')}, ${u.displayName} 💙`),
         h('p', { style: 'margin:0' }, t('home_lead')),
         h('div', { class: 'row', style: 'margin-top:14px' },
-          h('span', { class: 'pill primary' }, `${d.counts.members} ${t('members_count')}`),
+          h('span', { class: 'pill primary' }, `${d.counts.members} ${d.counts.members === 1 ? t('members_count_one') : t('members_count')}`),
           h('span', { class: 'pill primary' }, `${d.counts.posts} ${d.counts.posts === 1 ? t('posts_count_one') : t('posts_count')}`),
           d.unread ? h('a', { class: 'pill accent', href: '#/messages', style: 'text-decoration:none' }, `${d.unread} ${d.unread === 1 ? t('unread_msgs_one') : t('unread_msgs')}`) : null)),
       profileEmpty ? h('div', { class: 'notice warm row between', style: 'margin-top:16px' }, h('span', {}, t('complete_profile')), h('a', { class: 'btn small', href: '#/account' }, t('complete_profile_btn'))) : null,
